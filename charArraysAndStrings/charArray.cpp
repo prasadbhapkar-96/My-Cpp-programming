@@ -1,5 +1,5 @@
 #include <iostream>
-#include<cstring>
+#include <cstring>
 using namespace std;
 int main()
 {
@@ -15,6 +15,5 @@ int main()
     cout << work3 << endl;
     char work4[] = {'a', 'b', 'c', 'd', '\0'};
     cout << sizeof(work4);
-    cout<<strlen(work4)<<endl;
-   
+    cout << strlen(work4) << endl;
 }

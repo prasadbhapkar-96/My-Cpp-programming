@@ -18,5 +18,5 @@ int main()
     cout << "Enter a string : ";
     cin >> str;
     reverse(str, strlen(str));
-    cout <<"reverse : "<< str << endl;
+    cout << "reverse : " << str << endl;
 }
